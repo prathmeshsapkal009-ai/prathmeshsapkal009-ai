@@ -4,6 +4,18 @@
   AI & Data Science Engineering Student | Aspiring AI/ML Engineer | Python Developer
 </h3>
 
+## 👾 My GitHub Contribution Game
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prathmeshsapkal009-ai/prathmeshsapkal009-ai/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prathmeshsapkal009-ai/prathmeshsapkal009-ai/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man eating my GitHub contributions" src="https://raw.githubusercontent.com/prathmeshsapkal009-ai/prathmeshsapkal009-ai/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
+---
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Passionate+about+Artificial+Intelligence;Exploring+Machine+Learning+%26+Deep+Learning;Building+Data-Driven+Applications;Learning+LLMs+and+Generative+AI;Turning+Ideas+into+Working+Projects" alt="Typing SVG" />
 </p>
@@ -127,32 +139,7 @@ I'm a B.Tech Artificial Intelligence and Data Science student passionate about b
 - NPTEL – Python for Data Sciences (2026)
 - Simplilearn – Introduction to Data Analytics (2026)
 
----
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=prathmeshsapkal009-ai&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-streak-stats.demolab.com?user=prathmeshsapkal009-ai&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathmeshsapkal009-ai&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 👾 My GitHub Contribution Game
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prathmeshsapkal009-ai/prathmeshsapkal009-ai/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prathmeshsapkal009-ai/prathmeshsapkal009-ai/output/pacman-contribution-graph.svg">
-    <img alt="Pac-Man eating my GitHub contributions" src="https://raw.githubusercontent.com/prathmeshsapkal009-ai/prathmeshsapkal009-ai/output/pacman-contribution-graph.svg">
-  </picture>
-</p>
-
----
 
 ## 🤝 Let's Connect!
 
