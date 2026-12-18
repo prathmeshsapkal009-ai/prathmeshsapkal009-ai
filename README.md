@@ -77,20 +77,13 @@ I'm a B.Tech Artificial Intelligence and Data Science student passionate about b
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,streamlit" />
 </p>
 
-- Streamlit
-- REST APIs
-- JSON Handling
+
 
 ### Databases & Developer Tools
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,git,github,linux,vscode,docker" />
 </p>
 
-- MySQL
-- Git & GitHub
-- Linux CLI
-- Docker
-- MLflow
 
 ---
 
