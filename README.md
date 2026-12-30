@@ -131,6 +131,7 @@ I'm a B.Tech Artificial Intelligence and Data Science student passionate about b
 
 - NPTEL – Python for Data Sciences (2026)
 - Simplilearn – Introduction to Data Analytics (2026)
+- Forage generative AI Data Analysis job simulation
 
 
 
